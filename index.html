@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Repairs Bay</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    .brand { color:#0ea5e9; }
+    .brand-bg { background:#0ea5e9; }
+    .brand-bg-dark { background:#0369a1; }
+  </style>
+  <meta name="description" content="Repairs Bay - we specialize in providing fast, professional repair services for all kinds of electronic devices, including smartphones, tablets, laptops, game consoles, and more. Based in Queens, NY, our team is dedicated to extending the life of your devices with high-quality parts and expert care, all at affordable prices. We aim to make every repair experience smooth and convenient, giving you peace of mind and reliable results." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Repairs Bay" />
+  <meta property="og:description" content="computer repair service , best computer repair service , computer repair service near me, computer repair service Bensonhurst." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.repairsbay.com/" />
+  <meta property="og:image" content="https://i.postimg.cc/qR0YF2Hw/b66d85332ab53eabff4e434617fb8767.jpg" />
+  <link rel="icon" href="https://i.postimg.cc/qR0YF2Hw/b66d85332ab53eabff4e434617fb8767.jpg"/>
+  <style>
+    /* Simple fade-in */
+    .animate-fade { animation: fade 0.8s ease-out both; }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px);} to { opacity:1; transform: translateY(0);} }
+  </style>
+  
+  <!-- JSON-LD: LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "Repairs Bay",
+    "image": "https://ananda.cr/favicon-32x32.png",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6908 Bay Pkwy",
+      "addressLocality": "Brooklyn",
+      "addressRegion": "NY ",
+      "postalCode": "6112041",
+      "addressCountry": "USA"
+    },
+    "telephone": "+718-650-5757",
+    "url": "https://www.repairsbay.com/",
+    "openingHours": "Mon to Wed 10 am - 7 pm Thu Closed Fri 10?am?7?pm Sat ? Sun 11?am?7?pm",
+    "description": "Repairs Bay - we specialize in providing fast, professional repair services for all kinds of electronic devices, including smartphones, tablets, laptops, game consoles, and more. Based in Queens, NY, our team is dedicated to extending the life of your devices with high-quality parts and expert care, all at affordable prices. We aim to make every repair experience smooth and convenient, giving you peace of mind and reliable results."
+  }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <!-- Header -->
+  <header class="bg-white/90 backdrop-blur shadow-sm fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+      <span class="font-extrabold tracking-tight text-slate-900 text-xl">Repairs <span class="brand">Bay</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 font-semibold">
+        <a href="#about" class="hover:text-sky-600">About</a>
+        <a href="#activities" class="hover:text-sky-600">Activities</a>
+        <a href="#why" class="hover:text-sky-600">Why Us</a>
+        <a href="#faq" class="hover:text-sky-600">FAQ</a>
+        <a href="#contact" class="hover:text-sky-600">Contact</a>
+      </nav>
+      <div class="hidden md:flex items-center gap-3">
+        <a href="tel:+5067711994" class="brand-bg text-white font-bold py-2 px-4 rounded-full hover:brand-bg-dark transition">Call +1718-650-5757</a>
+      </div>
+      <button class="md:hidden" id="menuBtn" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-slate-700"><path d="M3.75 5.25h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Z"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-100">
+      <nav class="px-4 py-3 grid gap-3 bg-white">
+        <a href="#about" class="py-2">About</a>
+        <a href="#activities" class="py-2">Activities</a>
+        <a href="#why" class="py-2">Why Us</a>
+        <a href="#faq" class="py-2">FAQ</a>
+        <a href="#contact" class="py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="pt-24 md:pt-28">
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-sky-900 via-sky-700 to-cyan-600"></div>
+      <div class="absolute inset-0 opacity-30" style="background-image: radial-gradient(circle at 20% 10%, rgba(255,255,255,.3) 0 20%, transparent 21%), radial-gradient(circle at 80% 60%, rgba(255,255,255,.25) 0 18%, transparent 19%);"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 text-center text-white">
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight animate-fade">Complete Computer Repair Service in Bensonhurst by Repairs Bay  Fast & Reliable</h1>
+        <p class="mt-4 text-lg md:text-xl max-w-3xl mx-auto opacity-95">When your computer, tablet, or smartphone stops working, finding a reliable computer repair service near me becomes a top priority. At Repairs Bay, we proudly provide a trusted and best computer repair service for residents and businesses throughout Bensonhurst, Brooklyn, and surrounding neighborhoods.</p>
+        <div class="mt-8 flex items-center justify-center gap-4">
+        <a href="https://www.repairsbay.com/" class="brand-bg text-white font-bold py-3 px-6 rounded-full hover:brand-bg-dark transition">Visit Our Website</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-10 brand">About Us</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div class="space-y-4 text-lg text-slate-600">
+            <p>If youre searching for a dependable computer repair service Bensonhurst, Repairs Bay is your go-to destination. Our experienced technicians handle everything from hardware failures and software issues to virus removal and data recovery. Whether your PC is running slow, not turning on, or experiencing unexpected errors, we offer effective solutions tailored to your needs.
+
+We focus on transparency, fair pricing, and same-day service whenever possible making us the best computer repair service choice for Brooklyn customers.</p>
+          </div>
+          <div class="relative">
+            <div class="absolute -inset-2 rounded-2xl bg-sky-100 -z-10"></div>
+            <img src="https://i.postimg.cc/bwqdTBsF/2205727c1edc1d289622f74883e198df.jpg" class="rounded-2xl shadow-2xl w-full h-auto object-cover"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities / Services -->
+    <section id="activities" class="py-16 md:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">Activities</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card -->
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">computer repair service</h3>
+            <p class="text-slate-600">If youre looking for a trusted computer repair service, Repairs Bay is your local solution in Bensonhurst, Brooklyn. We specialize in fast, affordable, and professional repairs for desktops, laptops, tablets, and mobile devices. Whether your computer is running slow, wont turn on, or has software or hardware issues, our expert technicians are here to help.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">iPad Repair Near Me</h3>
+            <p class="text-slate-600">If youre searching for a reliable iPad repair near me, Repairs Bay is your trusted local repair shop in Bensonhurst, Brooklyn. We specialize in fast, affordable, and professional iPad repairs for all models, including screen replacements, battery issues, charging port repairs, and software troubleshooting.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">Mobile Phone Repair Near Me</h3>
+            <p class="text-slate-600">If youre searching for mobile phone repair near me, Repairs Bay is your trusted local repair center in Bensonhurst, Brooklyn. We provide fast, affordable, and professional mobile phone repair services for all major brands, including iPhone, Samsung, and other Android devices.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">Phone Fix Near Me</h3>
+            <p class="text-slate-600">If youre searching online for a fast and reliable phone fix near me, Repairs Bay is your trusted local repair shop in Bensonhurst, Brooklyn. We specialize in professional phone repair services for iPhone, Samsung, and other Android devices, delivering quick solutions at affordable prices.</p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">Why Choose Repairs Bay?</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-slate-50 rounded-2xl p-6 shadow">
+            <h4 class="font-bold text-lg mb-2">Experienced & Skilled Technicians</h4>
+            <p class="text-slate-600">Our technicians have hands-on experience repairing computers, laptops, iPads, iPhones, and mobile phones. Whether you need a computer repair service, iPad repair near me, or phone fix near me, your device is in expert hands.</p>
+          </div>
+          <div class="bg-slate-50 rounded-2xl p-6 shadow">
+            <h4 class="font-bold text-lg mb-2">Fast Turnaround Time</h4>
+            <p class="text-slate-600">We understand how important your devices are to your daily life. Thats why many repairs such as phone screen replacements and battery fixes are completed the same day whenever possible.</p>
+          </div>
+          <div class="bg-slate-50 rounded-2xl p-6 shadow">
+            <h4 class="font-bold text-lg mb-2">Honest & Affordable Pricing</h4>
+            <p class="text-slate-600">At Repairs Bay, there are no hidden fees. We provide clear diagnostics and fair pricing, helping customers trust us as the best computer repair service and mobile repair shop in Bensonhurst.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16 md:py-24 bg-slate-50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-10 brand">Frequently Asked Questions</h2>
+        <div class="space-y-4">
+          <!-- Item -->
+          <div class="bg-white rounded-xl shadow overflow-hidden">
+            <button class="w-full flex justify-between items-center px-6 py-4 text-left text-lg font-semibold text-slate-700 hover:bg-slate-50 focus:outline-none faq-toggle">
+              <span>How much does a computer repair service usually cost?</span>
+              <svg class="w-6 h-6 transform transition-transform duration-300 brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-content px-6 pb-4 hidden text-slate-600">The cost of a computer repair service depends on the issue, such as hardware replacement, software repair, or virus removal. At Repairs Bay, we offer competitive pricing and free diagnostics to ensure fair and transparent costs.</div>
+          </div>
+          <div class="bg-white rounded-xl shadow overflow-hidden">
+            <button class="w-full flex justify-between items-center px-6 py-4 text-left text-lg font-semibold text-slate-700 hover:bg-slate-50 focus:outline-none faq-toggle">
+              <span>How long does computer repair take?</span>
+              <svg class="w-6 h-6 transform transition-transform duration-300 brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-content px-6 pb-4 hidden text-slate-600">Most computer repairs can be completed the same day or within 24 48 hours, depending on the problem. Simple fixes like software issues or screen replacements are often done faster.</div>
+          </div>
+          <div class="bg-white rounded-xl shadow overflow-hidden">
+            <button class="w-full flex justify-between items-center px-6 py-4 text-left text-lg font-semibold text-slate-700 hover:bg-slate-50 focus:outline-none faq-toggle">
+              <span>Is it better to repair or replace a computer?</span>
+              <svg class="w-6 h-6 transform transition-transform duration-300 brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-content px-6 pb-4 hidden text-slate-600">In many cases, repairing a computer is more affordable than replacing it. Our technicians at Repairs Bay evaluate your device and recommend the most cost-effective option based on performance and repair cost.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact + Map -->
+    <section id="contact" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">Contact Us</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-start">
+          <div>
+            <p class="text-lg text-slate-700 mb-4"><strong>Business Name:</strong> Repairs Bay</p>
+            <ul class="text-slate-700 text-lg space-y-2 mb-6">
+              <li><strong>Address:</strong> 6908 Bay Pkwy, Brooklyn, NY 11204</li>
+              <li><strong>Phone:</strong> <a href="tel:+1 718-650-5757" class="text-sky-600 hover:underline">+1 718-650-5757</a></li>
+              <li><strong>Website:</strong> <a href="https://www.repairsbay.com/" class="text-sky-600 hover:underline" target="_blank" rel="noopener">https://www.repairsbay.com/</a></li>
+            <div class="flex items-center gap-3">
+            </div>
+          </div>
+          <div>
+            <div class="rounded-2xl shadow overflow-hidden">
+              <!-- Provided Google Map iframe -->
+             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3028.831344379007!2d-73.9842196!3d40.6115446!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c245e8b9adc0f9%3A0x1a3570e22101877a!2sRepairs%20Bay!5e0!3m2!1sen!2s!4v1767074542700!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Searches / Keywords -->
+    <section class="py-16 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h3 class="text-2xl font-bold text-center mb-6 brand">Related Searches</h3>
+        <ul class="flex flex-wrap justify-center gap-2 text-slate-700">
+          <li class="px-3 py-1 rounded-full bg-white shadow">computer repair service</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">best computer repair service </li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">computer repair service near me</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">computer repair service Bensonhurst</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">iPad repair near me</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">Mobile phone repair near me</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+      <p>&copy; <span id="year"></span> Repairs Bay  All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- FAQ Script & Mobile Menu -->
+  <script>
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('svg');
+        content.classList.toggle('hidden');
+        icon.classList.toggle('rotate-180');
+      });
+    });
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn) menuBtn.addEventListener('click', ()=> mobileMenu.classList.toggle('hidden'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
